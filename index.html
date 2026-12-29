@@ -269,6 +269,7 @@ footer .fr{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;ma
 .cur.on{transform:scale(1)}
 
 /* lightbox */
+.card .im img[src*="cat-ad"]{object-position:50% 20%}
 .lb{position:fixed;inset:0;z-index:80;background:rgba(8,7,6,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:24px}
 .lb.on{display:flex;animation:fd2 .35s}
 @keyframes fd2{from{opacity:0}}
@@ -338,7 +339,7 @@ footer .fr{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;ma
       <div class="glow" aria-hidden="true"></div>
       <div class="name" aria-hidden="true"><span class="w"><span class="first">Ibtesam Haider</span><span class="last"><i style="--i:0">C</i><i style="--i:1">h</i><i style="--i:2">e</i><i style="--i:3">e</i><i style="--i:4">m</i><i style="--i:5">a</i></span></span></div>
       <div class="me"><img src="media/me-cutout.webp" alt="Ibtesam Haider Cheema in a dark suit, seated on a studio stool" fetchpriority="high"></div>
-      <div class="tags" aria-hidden="true"><span class="tg t1"><b>●</b> Video editor</span><span class="tg t2">Karachi, PK</span><span class="tg t3">16 reels · PK + US</span></div>
+      <div class="tags" aria-hidden="true"><span class="tg t1"><b>●</b> Video editor</span><span class="tg t2">Karachi, PK</span><span class="tg t3">20 reels · PK + US</span></div>
     </div>
   </div>
   <div class="hb wrap">
@@ -363,7 +364,7 @@ footer .fr{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;ma
     <div class="cta" style="display:flex;gap:22px;flex-wrap:wrap"><a class="tl" href="#contact">Start a project ↗</a><a class="tl" href="https://calendly.com/ibtesam-xtarc/30min" target="_blank" rel="noopener">Book a 30-min call ↗</a></div>
   </div>
   <div class="stats rv">
-    <div class="stat"><b data-n="16">16</b><span class="lab">Reels in this portfolio</span></div>
+    <div class="stat"><b data-n="20">20</b><span class="lab">Reels in this portfolio</span></div>
     <div class="stat"><b data-n="6">6</b><span class="lab">Industries</span></div>
     <div class="stat"><b>24<span class="it" style="font-size:.5em">–48h</span></b><span class="lab">First cut turnaround</span></div>
     <div class="stat"><b>PK<span class="it acc" style="font-size:.7em"> + </span>US</b><span class="lab">Client base</span></div>
@@ -371,7 +372,7 @@ footer .fr{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;ma
 </div></section>
 
 <section id="featured"><div class="wrap">
-  <div class="sh rv"><div><span class="lab"><b>02</b> / Featured case studies</span><h2 style="margin-top:16px">The <em>brief</em>, the cut.</h2></div><a class="tl" href="#work">All 16 reels ↗</a></div>
+  <div class="sh rv"><div><span class="lab"><b>02</b> / Featured case studies</span><h2 style="margin-top:16px">The <em>brief</em>, the cut.</h2></div><a class="tl" href="#work">All 20 reels ↗</a></div>
   <div class="feat">
     <div class="fv rv" id="fv"><img id="fimg" alt=""><video id="fvid" muted loop playsinline preload="metadata"></video><span class="ph lab" id="fdur"></span></div>
     <div class="fi rv" id="fi"></div>
@@ -380,7 +381,7 @@ footer .fr{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;ma
 </div></section>
 
 <section id="work"><div class="wrap">
-  <div class="sh rv"><div><span class="lab"><b>03</b> / <span id="count">16</span> reels</span><h2 style="margin-top:16px">All <em>work</em></h2></div>
+  <div class="sh rv"><div><span class="lab"><b>03</b> / <span id="count">20</span> reels</span><h2 style="margin-top:16px">All <em>work</em></h2></div>
     <div class="filters" id="filters" role="group" aria-label="Filter work"></div></div>
   <div class="grid" id="grid"></div>
 </div></section>
@@ -465,10 +466,14 @@ const W = [
  {s:"watch",c:"Watch brand",cat:"brand",ty:"Product film",r:"Edit · light effects",t:"Luxury watch film",d:"The watch is the hero of every shot: dives through the dial, light glints and a launch-style build to the end.",g:["Product film","Light effects"]},
  {s:"spray-foam",c:"US client",cat:"brand",ty:"Service ad",r:"Edit · title overlays",t:"Spray foam insulation ad",d:"Service ad for a US insulation company with branded title overlays on job-site footage.",g:["Service ad","Overlays","International"]},
  {s:"cheezino-pizza",c:"Cheezino",cat:"sound",ty:"Animated ad",r:"Sound design only (animation by client)",t:"Pizza ad sound design",d:"Sound design for an animated ad: a whoosh on every cut, pops on text, themed sounds and a music bed mixed to platform loudness. Animation supplied by the client.",g:["SFX","Music","Mix"]},
+ {s:"cat-ad-glass",c:"Spec ad",cat:"ai",ty:"Animated AI ad",r:"Direction · AI animation · sound",t:"Third glass this week",d:"Animated spec ad for a cat water fountain, drawn and animated in code by directing an AI agent, with an AI voiceover. One 17-second story, four openers to test. Opener: he pushes a glass off the table.",g:["AI animation","AI voiceover","4 openers","Spec ad"]},
+ {s:"cat-ad-tap",c:"Spec ad",cat:"ai",ty:"Animated AI ad",r:"Direction · AI animation · sound",t:"Why does my cat do this?",d:"Animated spec ad for a cat water fountain, drawn and animated in code by directing an AI agent, with an AI voiceover. One 17-second story, four openers to test. Opener: he drinks straight from the kitchen tap.",g:["AI animation","AI voiceover","4 openers","Spec ad"]},
+ {s:"cat-ad-bowl",c:"Spec ad",cat:"ai",ty:"Animated AI ad",r:"Direction · AI animation · sound",t:"He won't touch it",d:"Animated spec ad for a cat water fountain, drawn and animated in code by directing an AI agent, with an AI voiceover. One 17-second story, four openers to test. Opener: he walks past a full bowl.",g:["AI animation","AI voiceover","4 openers","Spec ad"]},
+ {s:"cat-ad-hands",c:"Spec ad",cat:"ai",ty:"Animated AI ad",r:"Direction · AI animation · sound",t:"I bought my cat a fountain",d:"Animated spec ad for a cat water fountain, drawn and animated in code by directing an AI agent, with an AI voiceover. One 17-second story, four openers to test. Opener: the fountain held up over an unimpressed cat.",g:["AI animation","AI voiceover","4 openers","Spec ad"]},
 ];
-const DUR={"cheezino-angles":13,"cheezino-look":16,"mausqi-teaser":14,"mausqi-scan":15,"mara-cafe":12,"chef":18,"cheezino-pizza":20,"cheezino-opening":18,"mara-jam":25,"brand-reel":38,"bts-vlog":38,"concert-promo":50,"future-centre":14,"future-kinetic":14,"watch":31,"spray-foam":38};
-const CATS=[["all","All"],["food","Food & cafés"],["creator","Creators"],["brand","Brands"],["sound","Sound"]];
-const CATN={food:"Food",creator:"Creator",brand:"Brand",sound:"Sound"};
+const DUR={"cheezino-angles":13,"cheezino-look":16,"mausqi-teaser":14,"mausqi-scan":15,"mara-cafe":12,"chef":18,"cheezino-pizza":20,"cheezino-opening":18,"mara-jam":25,"brand-reel":38,"bts-vlog":38,"concert-promo":50,"future-centre":14,"future-kinetic":14,"watch":31,"spray-foam":38,"cat-ad-glass":20,"cat-ad-tap":20,"cat-ad-bowl":21,"cat-ad-hands":20};
+const CATS=[["all","All"],["food","Food & cafés"],["creator","Creators"],["brand","Brands"],["sound","Sound"],["ai","AI ads"]];
+const CATN={food:"Food",creator:"Creator",brand:"Brand",sound:"Sound",ai:"AI ad"};
 const FEAT=[
  ["cheezino-angles","Handheld phone clips, all shot at different distances. I stabilised and scaled every one so the burger stays the same size and dead-centre through each angle, then matched the colour shot to shot."],
  ["mausqi-teaser","Recreate a viral reference exactly, with the same texts and the same timing, using only the café's own footage, and lip-sync the talking clip to the reference voice."],
@@ -542,13 +547,14 @@ $("fi").onclick=e=>{const b=e.target.closest("[data-f]");if(b)feat(fi+ +b.datase
 feat(0);
 
 /* filters + grid */
-let cur="all",list=W,idx=0;
+let cur=location.hash==="#ai-ads"?"ai":"all",list=W,idx=0;
 function filters(){$("filters").innerHTML=CATS.map(([k,l])=>`<button class="fl" type="button" data-k="${k}" aria-pressed="${k===cur}">${l}<sup>${k==="all"?W.length:W.filter(w=>w.cat===k).length}</sup></button>`).join("")}
 function grid(){
  list=cur==="all"?W:W.filter(w=>w.cat===cur);$("count").textContent=list.length;
  $("grid").innerHTML=list.map((w,i)=>`<button class="card show" type="button" data-i="${i}" style="animation-delay:${Math.min(i,8)*50}ms"><div class="im"><img loading="lazy" src="media/${esc(w.s)}.jpg" alt="${esc(w.c)}: ${esc(w.t)}"><span class="du">${dur(w.s)}</span></div><span class="nm">${esc(w.t)}</span><span class="mt"><span class="lab">${esc(w.c)}</span><span class="lab">${CATN[w.cat]}</span></span></button>`).join("");
 }
 filters();grid();
+if(cur==="ai")addEventListener("load",()=>$("work").scrollIntoView());
 $("filters").onclick=e=>{const b=e.target.closest(".fl");if(!b||b.dataset.k===cur)return;cur=b.dataset.k;filters();grid()};
 $("grid").onclick=e=>{const c=e.target.closest(".card");if(c){list=cur==="all"?W:W.filter(w=>w.cat===cur);open(+c.dataset.i)}};
 if(fine){
